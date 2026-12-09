@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0b10" />
+    <meta name="description" content="MATTER is an imagined fashion house. Its first collection is a digital runway in nine material studies." />
+    <title>MATTER — The Material Series</title>
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="preload" as="image" href="/media/smoke-cover.webp" />
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 26 26"><path fill="currentColor" d="M13 0l2.65 8.69L24.26 6l-5.92 6.99L24.26 20l-8.61-2.69L13 26l-2.65-8.69L1.74 20l5.92-7.01L1.74 6l8.61 2.69z"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+      <symbol id="diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+      <symbol id="pause" viewBox="0 0 16 16"><path d="M5.5 4.25v7.5m5-7.5v7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" /></symbol>
+      <symbol id="play" viewBox="0 0 16 16"><path d="m6 4 6 4-6 4z" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" /></symbol>
+    </svg>
+
+    <a class="skip-link" href="#runway">Skip to the runway</a>
+    <header class="site-header">
+      <a class="wordmark" href="#runway" aria-label="MATTER home">
+        <svg aria-hidden="true"><use href="#mark" /></svg><span>MATTER</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#runway" aria-current="location">Runway</a>
+        <a href="#material-index">Material Index</a>
+      </nav>
+      <span class="header-edition mono">Digital Atelier<span></span></span>
+    </header>
+
+    <main>
+      <section id="runway" class="runway" aria-label="The Material Series runway" aria-describedby="runway-description" tabindex="-1">
+        <p id="runway-description" class="visually-hidden">In each of nine rooms, a model walks past monumental lettering sculpted from the material on display.</p>
+        <div class="stage" aria-hidden="true">
+          <div class="set" style="--ambient:#241739">
+            <div class="set-bleed"></div>
+            <div class="set-frame">
+              <img class="set-image" src="/media/smoke-cover.webp" alt="" width="1600" height="800" fetchpriority="high" />
+            </div>
+          </div>
+          <div class="glass" hidden></div>
+        </div>
+        <div class="stage-grade" aria-hidden="true"></div>
+
+        <div class="runway-top inset">
+          <div class="series mono"><span class="live-dot"></span>The Material Series <span class="series-divider"></span> Vol. 01</div>
+          <button class="motion-button mono" type="button" aria-label="Pause motion">
+            <svg aria-hidden="true"><use href="#pause" /></svg><span>Pause motion</span>
+          </button>
+        </div>
+
+        <div class="runway-bottom inset">
+          <div class="look" aria-live="polite" aria-atomic="true">
+            <p class="look-number mono">LOOK <span id="look-current">01</span><span class="look-slash">/</span>09</p>
+            <h1 id="look-name">Smoke</h1>
+            <p id="look-description" class="look-description">A study in the shape of air.</p>
+          </div>
+          <a class="discover mono" href="#material-index"><svg aria-hidden="true"><use href="#arrow" /></svg><span>Explore the collection</span></a>
+          <div class="controls" role="group" aria-label="Runway controls">
+            <div class="look-arrows">
+              <button class="arrow-button previous" type="button" aria-label="Previous look"><svg aria-hidden="true"><use href="#arrow" /></svg></button>
+              <button class="arrow-button next" type="button" aria-label="Next look"><svg aria-hidden="true"><use href="#arrow" /></svg></button>
+            </div>
+            <div class="look-progress" role="group" aria-label="Select a look"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="material-index" class="archive" aria-labelledby="archive-title" tabindex="-1">
+        <div class="archive-panel">
+          <header class="archive-header inset">
+            <div>
+              <p class="eyebrow mono"><span></span> The Collection</p>
+              <h2 id="archive-title">Material Index<sup>09</sup></h2>
+            </div>
+            <div class="archive-controls">
+              <span class="browse-label mono">Scroll to browse</span>
+              <button class="arrow-button archive-prev" type="button" aria-label="Scroll index left" disabled><svg aria-hidden="true"><use href="#arrow" /></svg></button>
+              <button class="arrow-button archive-next" type="button" aria-label="Scroll index right"><svg aria-hidden="true"><use href="#arrow" /></svg></button>
+            </div>
+          </header>
+          <div class="archive-viewport" role="group" aria-label="Nine material studies">
+            <ol class="archive-track"></ol>
+          </div>
+          <div class="archive-meter inset" aria-hidden="true"><span></span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer inset">
+      <a class="wordmark" href="#runway" aria-label="MATTER home"><svg aria-hidden="true"><use href="#mark" /></svg><span>MATTER</span></a>
+      <p class="mono">The Material Series · Vol. 01</p>
+      <a class="footer-link mono" href="#runway">Back to runway <svg aria-hidden="true"><use href="#diagonal" /></svg></a>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
